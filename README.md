@@ -2,8 +2,6 @@
 
 Semantic-Aware Calibration for Federated Learning with Long-Tailed Data
 
-![SAC-FL framework](figures/architecture.png)
-
 ## Citation
 
 W. Zeng, G. Mao, M. Li and L. Pan, "Semantic-Aware Calibration for Federated Learning with Long-Tailed Data," in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2026.3769102.
